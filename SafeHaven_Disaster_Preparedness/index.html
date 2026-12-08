@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101c2c">
+<title>SafeHaven | Disaster Preparedness</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <a class="logo" href="#"><span class="logo-icon">✚</span><span>Safe<span>Haven</span><small>DISASTER READINESS</small></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <nav class="nav">
+      <button class="nav-link active" data-page="dashboard"><span>▦</span> Dashboard</button>
+      <button class="nav-link" data-page="alerts"><span>◉</span> Disaster alerts <i class="nav-count">3</i></button>
+      <button class="nav-link" data-page="sos"><span>✚</span> SOS & location</button>
+      <button class="nav-link" data-page="contacts"><span>♧</span> Emergency contacts</button>
+      <button class="nav-link" data-page="shelters"><span>⌖</span> Hospitals & shelters</button>
+      <button class="nav-link" data-page="guides"><span>▤</span> Safety guidelines</button>
+      <button class="nav-link" data-page="checklist"><span>☑</span> Preparedness kit</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="prepared-card"><div class="prepared-icon">✦</div><b>Be ready before it happens.</b><p>A few small preparations can make a big difference.</p><button data-goto="checklist">Complete your kit →</button></div>
+      <div class="side-foot"><span class="green-dot"></span> LOCAL DEMO MODE <span>v1.0</span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+      <div class="breadcrumb">SafeHaven <span>/</span> <b id="crumb">Dashboard</b></div>
+      <div class="top-actions"><span class="demo-pill"><i></i> DEMO ENVIRONMENT</span><button class="avatar" title="Profile">Y</button></div>
+    </header>
+
+    <div class="content">
+      <section class="page active" id="page-dashboard">
+        <div class="welcome-row"><div><div class="eyebrow">TUESDAY · YOUR SAFETY SPACE</div><h1>Good to see you. <span>Stay prepared.</span></h1><p class="sub">Your emergency readiness information, all in one place.</p></div><button class="primary" data-goto="checklist">Review preparedness kit <span>→</span></button></div>
+        <div class="hero-alert"><div class="hero-alert-icon">!</div><div class="hero-alert-copy"><span>PREPAREDNESS REMINDER · SAMPLE</span><b>Know your safest route before an emergency.</b><p>This dashboard uses illustrative information for presentation. Always follow verified official alerts.</p></div><button class="hero-alert-action" data-goto="guides">View safety guides →</button></div>
+        <div class="section-head"><div><h2>Emergency quick actions</h2><p>Important tools when every moment matters.</p></div><span class="muted-label">QUICK ACCESS</span></div>
+        <div class="quick-grid">
+          <button class="quick-card sos-quick" data-goto="sos"><span class="quick-icon">✚</span><span><b>Emergency SOS</b><small>Get your location link</small></span><span class="quick-arrow">↗</span></button>
+          <button class="quick-card" data-goto="alerts"><span class="quick-icon orange">◉</span><span><b>Disaster alerts</b><small>View sample advisories</small></span><span class="quick-arrow">↗</span></button>
+          <button class="quick-card" data-goto="contacts"><span class="quick-icon blue">♧</span><span><b>Emergency contacts</b><small>Family and helplines</small></span><span class="quick-arrow">↗</span></button>
+          <button class="quick-card" data-goto="shelters"><span class="quick-icon green">⌖</span><span><b>Find nearby help</b><small>Search maps for facilities</small></span><span class="quick-arrow">↗</span></button>
+        </div>
+        <div class="dashboard-grid">
+          <div class="panel readiness-panel">
+            <div class="panel-title"><div><h2>Your preparedness kit</h2><p>Track the essentials you have ready.</p></div><button class="text-button" data-goto="checklist">View checklist →</button></div>
+            <div class="readiness-body"><div class="ring" id="progressRing"><div><strong id="progressPercent">0%</strong><small>READY</small></div></div><div class="readiness-copy"><b id="progressText">Let's get prepared</b><p id="progressSub">Complete your checklist to improve your readiness.</p><div class="mini-progress"><span id="miniProgress"></span></div><small id="progressCount">0 of 10 essentials completed</small></div></div>
+          </div>
+          <div class="panel contacts-preview"><div class="panel-title"><div><h2>Emergency numbers</h2><p>Quick access to key helplines.</p></div><span class="mini-badge">INDIA</span></div>
+            <a class="number-row" href="tel:112"><span class="number-icon red">112</span><span><b>National Emergency</b><small>Police · Fire · Emergency response</small></span><span class="call">Call ↗</span></a>
+            <a class="number-row" href="tel:108"><span class="number-icon blue">108</span><span><b>Ambulance</b><small>Medical emergency service</small></span><span class="call">Call ↗</span></a>
+          </div>
+        </div>
+        <div class="panel bottom-note"><span class="note-icon">ⓘ</span><div><b>A quick safety note</b><p>SafeHaven is a demonstration project. It does not receive live government alerts or dispatch emergency services. In a real emergency, contact official emergency services and follow local authorities.</p></div></div>
+      </section>
+
+      <section class="page" id="page-alerts">
+        <div class="page-heading"><div><div class="eyebrow">STAY INFORMED</div><h1>Disaster <span>alerts.</span></h1><p class="sub">A sample alert centre showing how advisories could be organized.</p></div><span class="sample-label">ILLUSTRATIVE ALERTS · NOT LIVE</span></div>
+        <div class="alert-banner"><span>!</span><div><b>Demo data only</b><p>These cards are examples for your presentation, not current warnings from NDMA, IMD or another authority.</p></div></div>
+        <div class="filter-row"><button class="filter active" data-filter="all">All alerts</button><button class="filter" data-filter="flood">Flood</button><button class="filter" data-filter="weather">Weather</button><button class="filter" data-filter="earthquake">Earthquake</button></div>
+        <div class="alerts-list">
+          <article class="alert-item critical" data-kind="flood"><div class="alert-symbol">≈</div><div class="alert-content"><div class="alert-meta"><span class="severity red-text">● HIGH PRIORITY · SAMPLE</span><span>DEMO ADVISORY</span></div><h3>Heavy rainfall and possible flooding</h3><p>In a flood situation, move to higher ground. Avoid walking or driving through floodwater and stay away from electrical equipment.</p><div class="alert-tags"><span>Flood safety</span><span>Evacuation awareness</span></div></div><span class="alert-date">Example 01</span></article>
+          <article class="alert-item" data-kind="weather"><div class="alert-symbol sun">☁</div><div class="alert-content"><div class="alert-meta"><span class="severity amber-text">● ADVISORY · SAMPLE</span><span>DEMO ADVISORY</span></div><h3>Severe weather preparedness</h3><p>Monitor official weather bulletins, charge essential devices and secure loose outdoor objects when severe weather is expected.</p><div class="alert-tags"><span>Weather</span><span>Preparedness</span></div></div><span class="alert-date">Example 02</span></article>
+          <article class="alert-item" data-kind="earthquake"><div class="alert-symbol purple">⌁</div><div class="alert-content"><div class="alert-meta"><span class="severity blue-text">● SAFETY GUIDANCE · SAMPLE</span><span>DEMO ADVISORY</span></div><h3>Earthquake safety reminder</h3><p>If shaking starts, Drop, Cover and Hold On. Stay away from windows and do not use elevators during shaking.</p><div class="alert-tags"><span>Earthquake</span><span>Safety guidance</span></div></div><span class="alert-date">Example 03</span></article>
+        </div>
+        <div class="source-box"><b>Where should real alerts come from?</b><p>A production version should connect to verified official sources such as NDMA SACHET and IMD. This demo does not fetch or verify live alerts.</p><a href="https://sachet.ndma.gov.in/" target="_blank" rel="noopener">NDMA SACHET portal ↗</a><a href="https://mausam.imd.gov.in/" target="_blank" rel="noopener">IMD ↗</a></div>
+      </section>
+
+      <section class="page" id="page-sos">
+        <div class="page-heading"><div><div class="eyebrow">EMERGENCY RESPONSE</div><h1>SOS & <span>live location.</span></h1><p class="sub">Generate a location link that you can share with someone you trust.</p></div><span class="secure-label">⌖ BROWSER GPS</span></div>
+        <div class="sos-layout">
+          <div class="panel sos-main"><div class="sos-top"><span class="sos-emblem">✚</span><span class="emergency-tag">EMERGENCY TOOL DEMO</span></div><h2>Need help?</h2><p>Press the button below to request your current location from your browser. Your permission is required.</p><button class="big-sos" id="getLocation"><span>✚</span> ACTIVATE SOS LOCATION</button><div class="gps-status" id="gpsStatus"><span class="status-dot"></span> Ready. No location has been requested.</div><div class="location-output" id="locationOutput" hidden><div class="output-head"><b>Location captured</b><span>GPS RESULT</span></div><p id="coords">—</p><a id="mapsUrl" href="#" target="_blank" rel="noopener">Open in Google Maps ↗</a><div class="output-actions"><button class="secondary" id="copyMessage">Copy SOS message</button><button class="secondary" id="shareMessage">Share</button></div></div><div class="privacy-note">⌑ Your browser asks for permission. This demo does not send your location to emergency services or automatically message your contacts.</div></div>
+          <div class="sos-side"><div class="panel steps-panel"><h3>How it works</h3><div class="step"><span>01</span><div><b>Activate SOS</b><small>Tap the location button.</small></div></div><div class="step"><span>02</span><div><b>Allow location access</b><small>Your browser requests permission.</small></div></div><div class="step"><span>03</span><div><b>Get your coordinates</b><small>Latitude and longitude are captured.</small></div></div><div class="step"><span>04</span><div><b>Share the map link</b><small>Copy or share it with your contacts.</small></div></div></div><div class="emergency-call"><div><small>INDIA · NATIONAL EMERGENCY</small><b>Need urgent assistance?</b><p>Call the national emergency number.</p></div><a href="tel:112">112 <span>↗</span></a></div><div class="small-warning">If location access fails, tell responders your address or a nearby landmark. Do not delay contacting emergency services.</div></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-contacts">
+        <div class="page-heading"><div><div class="eyebrow">PEOPLE YOU CAN REACH</div><h1>Emergency <span>contacts.</span></h1><p class="sub">Keep important numbers accessible in one place.</p></div><button class="primary" id="addContactBtn">＋ Add a contact</button></div>
+        <div class="contact-highlight"><div class="contact-highlight-icon">☎</div><div><b>National emergency helpline</b><p>For urgent emergency assistance in India.</p></div><a href="tel:112">Call 112 ↗</a></div>
+        <div class="section-title-row"><h2>Important helplines</h2><span>QUICK DIAL</span></div>
+        <div class="helpline-grid"><a href="tel:112" class="helpline-card"><span class="helpline-number">112</span><b>National Emergency</b><small>Emergency response</small><span class="dial">Call now ↗</span></a><a href="tel:108" class="helpline-card"><span class="helpline-number blue-bg">108</span><b>Ambulance</b><small>Medical emergency</small><span class="dial">Call now ↗</span></a></div>
+        <div class="section-title-row"><h2>Your saved contacts</h2><span id="contactCount">0 SAVED</span></div>
+        <div class="panel saved-contacts" id="savedContacts"></div>
+        <div class="privacy-note">Contacts are stored in this browser using Local Storage. They are not uploaded or synchronized to another device.</div>
+      </section>
+
+      <section class="page" id="page-shelters">
+        <div class="page-heading"><div><div class="eyebrow">FIND SUPPORT NEAR YOU</div><h1>Hospitals & <span>shelters.</span></h1><p class="sub">Use map search to look for nearby emergency facilities.</p></div><span class="secure-label">MAP SEARCH</span></div>
+        <div class="map-search panel"><div class="map-art"><div class="map-grid"></div><span class="map-pin">⌖</span><span class="map-caption">YOUR AREA · MAP SEARCH</span></div><div class="map-search-content"><h2>Find nearby help</h2><p>This demo can open a map search for facilities around your current area. Verify availability and routes with local authorities.</p><button class="primary" id="findHospitals">⌖ Search nearby hospitals</button><button class="secondary" id="findShelters">Search relief shelters</button><small>Opens Google Maps in a new tab. This website does not track live shelter capacity.</small></div></div>
+        <div class="section-title-row"><h2>Before you travel</h2><span>SAFETY REMINDERS</span></div>
+        <div class="resource-grid"><div class="resource-card"><span>01</span><b>Check official instructions</b><p>Follow evacuation orders and guidance from local authorities.</p></div><div class="resource-card"><span>02</span><b>Choose a safe route</b><p>Avoid flooded roads, damaged bridges and restricted areas.</p></div><div class="resource-card"><span>03</span><b>Keep someone informed</b><p>Share your destination and expected arrival with family.</p></div></div>
+        <div class="alert-banner soft"><span>ⓘ</span><div><b>No facility records are embedded</b><p>Actual shelter locations and availability vary. Use verified local government information before travelling.</p></div></div>
+      </section>
+
+      <section class="page" id="page-guides">
+        <div class="page-heading"><div><div class="eyebrow">KNOW WHAT TO DO</div><h1>Safety <span>guidelines.</span></h1><p class="sub">Simple actions to consider before, during and after a disaster.</p></div><span class="secure-label">SAFETY LIBRARY</span></div>
+        <div class="guide-tabs"><button class="guide-tab active" data-hazard="flood">🌊 Flood</button><button class="guide-tab" data-hazard="earthquake">〰 Earthquake</button><button class="guide-tab" data-hazard="cyclone">🌀 Cyclone</button><button class="guide-tab" data-hazard="fire">🔥 Fire</button></div>
+        <div id="guideContent" class="guide-content"></div>
+        <div class="source-box"><b>Important</b><p>These are general educational reminders for this project demo. Follow the latest instructions from official disaster management authorities for your location and situation.</p><a href="https://ndma.gov.in/" target="_blank" rel="noopener">NDMA India ↗</a><a href="https://www.ready.gov/" target="_blank" rel="noopener">Ready.gov ↗</a></div>
+      </section>
+
+      <section class="page" id="page-checklist">
+        <div class="page-heading"><div><div class="eyebrow">GET READY IN ADVANCE</div><h1>Preparedness <span>kit.</span></h1><p class="sub">Tick off the essentials you have prepared. Your progress is saved in this browser.</p></div><button class="secondary" id="resetChecklist">Reset checklist ↺</button></div>
+        <div class="check-progress panel"><div><span>YOUR READINESS PROGRESS</span><b id="checkPercent">0%</b></div><div class="large-progress"><span id="checkBar"></span></div><small id="checkSummary">0 of 10 items completed</small></div>
+        <div class="checklist-grid">
+          <div class="panel checklist-group"><div class="group-head"><span>🎒</span><div><h3>Emergency supplies</h3><small>Basic items for your emergency kit</small></div></div><div id="supplyItems"></div></div>
+          <div class="panel checklist-group"><div class="group-head"><span>📄</span><div><h3>Important documents</h3><small>Keep copies safe and accessible</small></div></div><div id="documentItems"></div></div>
+        </div>
+        <div class="check-footer"><span>✦</span> Keep your kit updated and check expiry dates regularly.</div>
+      </section>
+    </div>
+    <footer class="footer"><span>SafeHaven · Disaster Preparedness Concept</span><span>BUILT FOR ACADEMIC DEMONSTRATION <b>·</b> NOT AN EMERGENCY SERVICE</span></footer>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="contactModal" hidden><div class="modal"><div class="modal-head"><div><small>PERSONAL EMERGENCY NETWORK</small><h2>Add a contact</h2></div><button id="closeModal" class="close">✕</button></div><form id="contactForm"><label for="contactName">Contact name</label><input id="contactName" required maxlength="40" placeholder="e.g. Family member"><label for="contactPhone">Phone number</label><input id="contactPhone" required type="tel" maxlength="18" placeholder="e.g. +91 9876543210"><div class="modal-actions"><button type="button" class="secondary" id="cancelModal">Cancel</button><button class="primary" type="submit">Save contact</button></div></form></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>

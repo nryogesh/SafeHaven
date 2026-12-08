@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071a2b" />
+  <title>Disaster Preparedness App | Case Study</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#slide-1" aria-label="Go to presentation start">
+        <span class="brand-mark">✚</span>
+        <span>DISASTER<span class="brand-light">GUARD</span></span>
+      </a>
+      <div class="top-meta"><span class="live-dot"></span> CASE STUDY PRESENTATION <span class="meta-divider">|</span> AIML</div>
+      <button class="outline-btn" id="overviewBtn">All slides <span>▦</span></button>
+    </header>
+
+    <main>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="presentation">
+        <aside class="side-rail">
+          <div class="rail-label">PRESENTATION</div>
+          <nav id="slideNav" aria-label="Slide navigation"></nav>
+          <div class="rail-bottom"><span class="live-dot"></span> READY MODE</div>
+        </aside>
+
+        <section class="slide-area">
+          <div class="slide-counter"><span id="currentNumber">01</span><span class="counter-line"></span><span id="totalNumber">11</span></div>
+          <div class="slides" id="slides">
+
+            <article class="slide active" id="slide-1" data-title="Introduction">
+              <div class="eyebrow"><span class="eyebrow-icon">✦</span> ENGINEERING CASE STUDY <span class="eyebrow-line"></span> 01 / 10</div>
+              <div class="hero-grid">
+                <div>
+                  <div class="hero-kicker">A SMART DIGITAL SOLUTION FOR</div>
+                  <h1>DISASTER<br><span class="accent-text">PREPAREDNESS</span><br>APP<span class="title-dot">.</span></h1>
+                  <p class="hero-copy">A unified, browser-accessible platform designed to help citizens prepare, respond and recover during emergencies.</p>
+                  <div class="hero-tags"><span>EMERGENCY RESPONSE</span><span>LIVE LOCATION CONCEPT</span><span>PUBLIC SAFETY</span></div>
+                  <button class="primary-btn" data-goto="2">Explore the case study <span>→</span></button>
+                </div>
+                <div class="hero-visual">
+                  <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+                  <div class="shield"><span>✚</span></div>
+                  <div class="float-card alert-float"><span class="alert-pulse"></span><div><small>EMERGENCY STATUS</small><strong>Preparedness first</strong></div></div>
+                  <div class="float-card location-float"><span class="pin">⌖</span><div><small>LOCATION SUPPORT</small><strong>GPS + Maps link</strong></div></div>
+                  <div class="visual-caption">BE READY. STAY INFORMED. STAY SAFE.</div>
+                </div>
+              </div>
+              <div class="title-footer">
+                <div><small>TEAM MEMBERS · 3RD YEAR ENGINEERING</small><p>S. Yuva Keerthana · Mouna Shree A · Kirthi JC<br>Rakshitha · Yogesh N R</p></div>
+                <div><small>DEPARTMENT</small><p>Artificial Intelligence & Machine Learning</p></div>
+                <div><small>INSTITUTION</small><p>Cambridge Institute of Technology</p></div>
+              </div>
+              <div class="speaker-note"><b>Presentation cue:</b> Introduce the project as a proposed smart web solution for disaster preparedness and emergency support.</div>
+            </article>
+
+            <article class="slide" id="slide-2" data-title="Overview & Challenges">
+              <div class="eyebrow">MEMBER 1 <span class="eyebrow-line"></span> OVERVIEW & CHALLENGES <span class="eyebrow-line"></span> 02 / 10</div>
+              <h2>Why do we need <span class="accent-text">preparedness?</span></h2>
+              <p class="lead">Preparedness means planning and being ready before a crisis, so casualties, confusion and panic can be reduced.</p>
+              <div class="hazard-strip">
+                <div class="hazard-intro"><small>HAZARDS WE MUST PREPARE FOR</small><strong>Natural &<br>man-made</strong></div>
+                <div class="hazard"><span>🌊</span><b>Floods</b></div><div class="hazard"><span>〰️</span><b>Earthquakes</b></div><div class="hazard"><span>🌀</span><b>Cyclones</b></div><div class="hazard"><span>⛰️</span><b>Landslides</b></div><div class="hazard"><span>🔥</span><b>Fires / spills</b></div>
+              </div>
+              <div class="section-label">KEY PROBLEMS PEOPLE FACE DURING DISASTERS</div>
+              <div class="problem-grid">
+                <div class="problem-card"><span>01</span><div><b>Lack of timely information</b><p>Delayed or fragmented localized warnings.</p></div></div>
+                <div class="problem-card"><span>02</span><div><b>Delayed communication</b><p>Panic and network congestion slow alerts.</p></div></div>
+                <div class="problem-card"><span>03</span><div><b>Finding shelters / hospitals</b><p>Unclear routes to nearby safe facilities.</p></div></div>
+                <div class="problem-card"><span>04</span><div><b>Contacting help</b><p>Emergency numbers are scattered under stress.</p></div></div>
+                <div class="problem-card"><span>05</span><div><b>Low safety awareness</b><p>People may not know hazard-specific do's and don'ts.</p></div></div>
+                <div class="problem-card"><span>06</span><div><b>Sharing exact location</b><p>It can be difficult to describe coordinates verbally.</p></div></div>
+              </div>
+              <div class="problem-statement"><span>PROBLEM STATEMENT</span><p>Citizens lack a unified, browser-accessible disaster preparedness interface integrating timely alerts, one-tap SOS GPS sharing, verified contacts, nearby shelter / hospital access and preparedness checklists.</p></div>
+              <div class="speaker-note"><b>Explain:</b> The main issue is fragmentation. People may need to switch between alerts, phone contacts, maps and safety instructions during a stressful situation.</div>
+            </article>
+
+            <article class="slide" id="slide-3" data-title="Literature Review">
+              <div class="eyebrow">MEMBER 2 <span class="eyebrow-line"></span> LITERATURE REVIEW & GAP ANALYSIS <span class="eyebrow-line"></span> 03 / 10</div>
+              <h2>What exists — and <span class="accent-text">what is missing?</span></h2>
+              <p class="lead">Existing applications provide valuable services, but each has a different focus and limitations.</p>
+              <div class="comparison-cards">
+                <div class="review-card"><div class="review-top"><span class="country">USA</span><span class="review-icon">🏛</span></div><h3>FEMA App</h3><p>Alerts, shelter maps, disaster guides and recovery links.</p><div class="pro"><b>Strength</b> Multilingual information and recovery resources.</div><div class="con"><b>Limitation</b> Primarily U.S.-focused; maps need data connectivity.</div></div>
+                <div class="review-card"><div class="review-top"><span class="country">USA</span><span class="review-icon">✚</span></div><h3>Red Cross Emergency</h3><p>Weather alerts, radar, shelter map, “I'm Safe” and offline guides.</p><div class="pro"><b>Strength</b> Accessible safety tips and offline guidance.</div><div class="con"><b>Limitation</b> No one-tap GPS SOS link to personal contacts.</div></div>
+                <div class="review-card"><div class="review-top"><span class="country">INDIA</span><span class="review-icon">🇮🇳</span></div><h3>SACHET – NDMA</h3><p>Geo-targeted alerts, CAP feeds, Indian languages and do's / don'ts.</p><div class="pro"><b>Strength</b> Multi-agency verified alerts.</div><div class="con"><b>Limitation</b> Alert-centric; lacks personal SOS and checklists.</div></div>
+              </div>
+              <div class="section-label">GAP ANALYSIS</div>
+              <div class="gap-table">
+                <div class="gap-row gap-head"><span>PARAMETER</span><span>TRADITIONAL METHODS</span><span>EXISTING APPS</span><span>PROPOSED WEB APP</span></div>
+                <div class="gap-row"><b>Disaster alerts</b><span>One-way broadcast; may be delayed</span><span>Agency-specific alerts</span><strong>Centralized multi-hazard dashboard</strong></div>
+                <div class="gap-row"><b>SOS & location</b><span>Verbal description on calls</span><span>Limited safety / helpline features</span><strong>One-tap SOS + browser GPS map link</strong></div>
+                <div class="gap-row"><b>Guides & checklist</b><span>Paper notes / pamphlets</span><span>Guides in selected apps</span><strong>Interactive guides + saved checklist</strong></div>
+                <div class="gap-row"><b>Access</b><span>No personalization</span><span>May require install / setup</span><strong>Lightweight browser interface</strong></div>
+              </div>
+              <p class="source-line">Sources named in the case study: FEMA.gov / Ready.gov · American Red Cross · NDMA India SACHET Portal</p>
+              <div class="speaker-note"><b>Explain:</b> We are not saying existing apps are ineffective. Our proposed contribution is to combine useful functions into one lightweight interface.</div>
+            </article>
+
+            <article class="slide" id="slide-4" data-title="Proposed Solution">
+              <div class="eyebrow">MEMBER 2 <span class="eyebrow-line"></span> PROPOSED SOLUTION <span class="eyebrow-line"></span> 04 / 10</div>
+              <h2>One hub. Seven <span class="accent-text">core features.</span></h2>
+              <p class="lead">A lightweight web application supporting citizens before, during and after disasters.</p>
+              <div class="objective"><span class="objective-icon">◎</span><div><small>CORE OBJECTIVE</small><p>Unify SOS location sharing, alerts, emergency contacts, shelters, safety guides and preparedness checklists in one browser-accessible place.</p></div></div>
+              <div class="feature-grid">
+                <div class="feature-card"><span class="feature-symbol red">SOS</span><div><b>01 · SOS emergency button</b><p>High-visibility one-tap emergency mode.</p></div></div>
+                <div class="feature-card"><span class="feature-symbol blue">GPS</span><div><b>02 · Live location sharing</b><p>Captures coordinates and creates a Google Maps URL.</p></div></div>
+                <div class="feature-card"><span class="feature-symbol amber">ALRT</span><div><b>03 · Disaster alerts</b><p>Flood, earthquake, cyclone and heavy-rain warnings.</p></div></div>
+                <div class="feature-card"><span class="feature-symbol green">CALL</span><div><b>04 · Emergency contacts</b><p>Locally saved family contacts and quick 112 / 108 access.</p></div></div>
+                <div class="feature-card"><span class="feature-symbol violet">MAP</span><div><b>05 · Hospitals & shelters</b><p>Directory concept for nearby relief and medical facilities.</p></div></div>
+                <div class="feature-card"><span class="feature-symbol teal">SAFE</span><div><b>06 · Safety guidelines</b><p>Before, during and after guidance for each hazard.</p></div></div>
+                <div class="feature-card"><span class="feature-symbol lime">LIST</span><div><b>07 · Preparedness checklist</b><p>Interactive kit and document tracker saved in browser storage.</p></div></div>
+              </div>
+              <div class="speaker-note"><b>Explain:</b> Highlight that Local Storage keeps contacts and checklist items in the same browser. It does not automatically synchronize them across devices.</div>
+            </article>
+
+            <article class="slide" id="slide-5" data-title="Flood Case Study">
+              <div class="eyebrow">MEMBER 3 <span class="eyebrow-line"></span> CASE STUDY WALKTHROUGH <span class="eyebrow-line"></span> 05 / 10</div>
+              <h2>Case study: an <span class="accent-text">urban flood.</span></h2>
+              <div class="scenario-banner"><span class="scenario-icon">🌧</span><div><small>HYPOTHETICAL SCENARIO</small><p>Continuous heavy rainfall triggers flash flooding in a low-lying residential area. Residents need early warnings, safe evacuation guidance, nearby shelters and immediate SOS assistance.</p></div></div>
+              <div class="scenario-summary"><div><small>TRIGGER</small><b>Water levels rise</b><p>Ground-floor homes become isolated.</p></div><div><small>APP RESPONSE</small><b>SOS + GPS</b><p>Location can be shared with family.</p></div><div><small>SAFETY ACTION</small><b>Find safe ground</b><p>Locate an elevated shelter or hospital.</p></div></div>
+              <div class="timeline">
+                <div class="timeline-step"><div class="timeline-marker">01</div><div><span class="phase">BEFORE · PREPAREDNESS</span><h3>Get ready early</h3><ul><li>Check heavy-rain and flood advisories.</li><li>Prepare torch, power bank, medicines and ID documents.</li><li>Save family numbers and relevant helplines.</li></ul></div></div>
+                <div class="timeline-step"><div class="timeline-marker red-marker">02</div><div><span class="phase">DURING · RESPONSE</span><h3>Act and share location</h3><ul><li>Activate SOS and allow browser location access.</li><li>Generate a map link to share with contacts.</li><li>Look for a safe, elevated shelter and medical help.</li></ul></div></div>
+                <div class="timeline-step"><div class="timeline-marker green-marker">03</div><div><span class="phase">AFTER · RECOVERY</span><h3>Stay cautious</h3><ul><li>Avoid live wires and contaminated floodwater.</li><li>Follow safe-water guidance, including boiling water when advised.</li><li>Check in with family and update the readiness kit.</li></ul></div></div>
+              </div>
+              <div class="speaker-note"><b>Explain:</b> Walk the audience through the same resident's journey: preparation before rainfall, response when water rises, and safety after the flood.</div>
+            </article>
+
+            <article class="slide" id="slide-6" data-title="Core Functionalities">
+              <div class="eyebrow">MEMBER 3 <span class="eyebrow-line"></span> CORE FUNCTIONALITIES <span class="eyebrow-line"></span> 06 / 10</div>
+              <h2>How does the <span class="accent-text">SOS workflow</span> work?</h2>
+              <div class="workflow">
+                <div class="workflow-step"><span>01</span><b>User activates SOS</b><small>Emergency button</small></div><i>→</i>
+                <div class="workflow-step"><span>02</span><b>Browser asks permission</b><small>Geolocation consent</small></div><i>→</i>
+                <div class="workflow-step"><span>03</span><b>GPS gets coordinates</b><small>Latitude + longitude</small></div><i>→</i>
+                <div class="workflow-step"><span>04</span><b>Maps link is created</b><small>Google Maps URL</small></div><i>→</i>
+                <div class="workflow-step"><span>05</span><b>Share with contacts</b><small>Share / copy link</small></div>
+              </div>
+              <div class="demo-grid">
+                <div class="demo-panel sos-panel">
+                  <div class="panel-heading"><span class="status-dot"></span> INTERACTIVE SOS DEMO <span class="demo-tag">BROWSER GPS</span></div>
+                  <p class="demo-description">Try the proposed location workflow. Your browser will ask permission before sharing your location.</p>
+                  <button class="sos-button" id="sosButton"><span>✚</span> ACTIVATE SOS</button>
+                  <div class="sos-status" id="sosStatus" aria-live="polite">Standby — no location has been requested.</div>
+                  <div class="location-result" id="locationResult" hidden>
+                    <small>LOCATION RESULT</small><p id="coordinates">—</p><a id="mapLink" href="#" target="_blank" rel="noopener">Open location in Google Maps ↗</a>
+                    <button class="copy-btn" id="copyLocation">Copy emergency message</button>
+                  </div>
+                  <div class="fallback-note">If permission is denied or GPS is unavailable, retry or provide a landmark manually. Emergency number shown in this case study: <b>112</b>.</div>
+                </div>
+                <div class="demo-panel alert-panel">
+                  <div class="panel-heading"><span class="status-dot amber-dot"></span> SAMPLE ALERT DASHBOARD <span class="demo-tag sample-tag">ILLUSTRATIVE</span></div>
+                  <div class="sample-alert red-alert"><div><span>FLOOD</span><b>RED ALERT: FLOOD</b></div><p>Heavy rainfall advisory in Zone B. Move to higher ground.</p><small>Sample alert · Not a live government feed</small></div>
+                  <div class="sample-alert"><div><span>CYCLONE</span><b>Cyclone warning</b></div><p>Coastal wind advisory — follow official instructions.</p></div>
+                  <div class="sample-alert"><div><span>EARTHQUAKE</span><b>Earthquake advisory</b></div><p>Drop, Cover and Hold On.</p></div>
+                  <div class="sample-alert"><div><span>HEAVY RAIN</span><b>Heavy rain alert</b></div><p>Monitor official weather updates.</p></div>
+                </div>
+              </div>
+              <div class="speaker-note"><b>Demonstrate:</b> Click Activate SOS. Explain that this is a browser Geolocation demonstration, not a connection to a rescue service. The sample alert cards are not live alerts.</div>
+            </article>
+
+            <article class="slide" id="slide-7" data-title="Technical Design">
+              <div class="eyebrow">MEMBER 4 <span class="eyebrow-line"></span> TECHNICAL DESIGN & STACK <span class="eyebrow-line"></span> 07 / 10</div>
+              <h2>Six layers of <span class="accent-text">system architecture.</span></h2>
+              <p class="lead">The proposed client-side core is planned around standard browser technologies.</p>
+              <div class="architecture">
+                <div class="arch-layer"><span class="arch-num">01</span><div><b>User layer</b><small>Citizen accesses the app through a web browser</small></div><em>USER</em></div>
+                <div class="arch-layer"><span class="arch-num">02</span><div><b>Presentation layer</b><small>HTML5 + CSS3 responsive interface</small></div><em>UI</em></div>
+                <div class="arch-layer"><span class="arch-num">03</span><div><b>Application logic</b><small>JavaScript handles SOS, alerts and checklists</small></div><em>LOGIC</em></div>
+                <div class="arch-layer"><span class="arch-num">04</span><div><b>Location layer</b><small>Browser Geolocation API captures GPS with consent</small></div><em>GPS</em></div>
+                <div class="arch-layer"><span class="arch-num">05</span><div><b>Storage layer</b><small>Local Storage saves contacts and checklist data</small></div><em>LOCAL</em></div>
+                <div class="arch-layer future-layer"><span class="arch-num">06</span><div><b>External integration</b><small>Optional backend, verified alert feeds and APIs</small></div><em>FUTURE</em></div>
+              </div>
+              <div class="tech-bottom">
+                <div><small>PLANNED CORE TECHNOLOGIES</small><p><b>HTML5</b> structure · <b>CSS3</b> responsive UI · <b>JavaScript</b> interaction · <b>Geolocation API</b> GPS · <b>Local Storage</b> persistence</p></div>
+                <div><small>OPTIONAL FUTURE INTEGRATION</small><p><b>Node.js / Express</b> backend · <b>Firebase</b> database / notifications · <b>CAP APIs</b> official alerts</p></div>
+              </div>
+              <p class="planned-note">Architecture and integrations are presented as planned design; the PPT states the website is not yet implemented at the time of the case study.</p>
+              <div class="speaker-note"><b>Explain:</b> The first five layers describe the planned browser-side system. The sixth layer is future work, not a currently implemented integration.</div>
+            </article>
+
+            <article class="slide" id="slide-8" data-title="Control Flow">
+              <div class="eyebrow">MEMBER 4 <span class="eyebrow-line"></span> CONTROL FLOW <span class="eyebrow-line"></span> 08 / 10</div>
+              <h2>Application <span class="accent-text">control flow.</span></h2>
+              <p class="lead">The app first checks whether the user needs emergency assistance or normal preparedness information.</p>
+              <div class="flowchart">
+                <div class="flow-node start-node">START · Open Disaster Preparedness App</div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-node">Access dashboard</div><div class="flow-arrow">↓</div>
+                <div class="flow-node">Select Emergency Mode or Normal Mode</div><div class="flow-arrow">↓</div>
+                <div class="flow-node decision">Is there an emergency?</div>
+                <div class="branch-labels"><span>YES</span><span>NO</span></div>
+                <div class="branch-lines"><span></span><span></span></div>
+                <div class="flow-branches">
+                  <div class="branch emergency-branch"><div class="flow-node">Activate SOS</div><div class="flow-arrow">↓</div><div class="flow-node">Request location permission</div><div class="flow-arrow">↓</div><div class="flow-node">Capture GPS & generate Maps link</div><div class="flow-arrow">↓</div><div class="flow-node">Share location with contacts</div><div class="flow-arrow">↓</div><div class="flow-node">Show emergency assistance info</div></div>
+                  <div class="branch normal-branch"><div class="flow-node">Display disaster alerts</div><div class="flow-arrow">↓</div><div class="flow-node">Show safety guidelines</div><div class="flow-arrow">↓</div><div class="flow-node">Display nearby resources</div><div class="flow-arrow">↓</div><div class="flow-node">Update preparedness checklist</div></div>
+                </div>
+                <div class="flow-arrow">↓</div><div class="flow-node end-node">END</div>
+              </div>
+              <div class="speaker-note"><b>Explain:</b> The YES branch prioritizes SOS and location sharing. The NO branch provides alerts, guidelines, resources and checklist access.</div>
+            </article>
+
+            <article class="slide" id="slide-9" data-title="Evaluation & Roadmap">
+              <div class="eyebrow">MEMBER 5 <span class="eyebrow-line"></span> EVALUATION & ROADMAP <span class="eyebrow-line"></span> 09 / 10</div>
+              <h2>Benefits, limits & <span class="accent-text">what comes next.</span></h2>
+              <div class="evaluation-grid">
+                <div class="evaluation-card advantages"><div class="eval-heading"><span>＋</span><h3>Key advantages</h3></div><ul><li>Quick access to SOS, helplines and safety actions.</li><li>GPS coordinates can become a clickable Maps link.</li><li>Alerts, shelters, contacts and guides in one place.</li><li>Interactive checklist supports readiness.</li><li>Simple interface can reduce confusion during panic.</li><li>Personal and national contacts are accessible.</li></ul></div>
+                <div class="evaluation-card limitations"><div class="eval-heading"><span>!</span><h3>Current limitations</h3></div><ul><li>Online maps and live feeds require connectivity.</li><li>GPS may be less accurate indoors or in dense buildings.</li><li>Location sharing requires browser permission.</li><li>Sharing a location does not guarantee rescue dispatch.</li><li>Alert accuracy depends on verified official sources.</li><li>Local Storage does not sync across users or devices.</li><li>Power and network outages can disrupt access.</li></ul></div>
+                <div class="evaluation-card roadmap"><div class="eval-heading"><span>↗</span><h3>Future enhancements</h3></div><ul><li>AI-based hazard risk prediction.</li><li>Multilingual regional interface.</li><li>Offline PWA mode for cached guides and checklists.</li><li>Government CAP integration: NDMA SACHET and IMD.</li><li>Live shelter capacity and supply tracking.</li><li>Rescue / ambulance API integration.</li><li>Geo-fenced push alerts using Firebase.</li></ul></div>
+              </div>
+              <div class="speaker-note"><b>Explain:</b> Be clear about limitations. The proposed app supports preparedness and communication, but it cannot guarantee rescue, GPS accuracy or uninterrupted network access.</div>
+            </article>
+
+            <article class="slide" id="slide-10" data-title="Conclusion">
+              <div class="eyebrow">MEMBER 5 <span class="eyebrow-line"></span> CLOSING SUMMARY <span class="eyebrow-line"></span> 10 / 10</div>
+              <div class="closing-layout">
+                <div>
+                  <div class="eyebrow closing-eyebrow">CASE STUDY COMPLETE</div>
+                  <h2>Prepared today.<br><span class="accent-text">Safer tomorrow.</span></h2>
+                  <p class="lead">A unified digital interface can make important emergency actions easier to access when every moment matters.</p>
+                  <div class="takeaways">
+                    <div><span>01</span><p><b>Preparedness matters</b><small>Planning and accessible safety actions can reduce vulnerability and panic.</small></p></div>
+                    <div><span>02</span><p><b>Technology can help</b><small>HTML, Geolocation and Local Storage enable device-independent support.</small></p></div>
+                    <div><span>03</span><p><b>Integration is the goal</b><small>SOS, alerts, shelters, contacts and checklists in one interface.</small></p></div>
+                  </div>
+                </div>
+                <div class="thank-you-card"><div class="thank-shield">✚</div><h3>THANK<br>YOU<span>.</span></h3><p>Questions & discussion</p><div class="thank-line"></div><small>DISASTER PREPAREDNESS APP</small></div>
+              </div>
+              <div class="references"><b>REFERENCES</b><span>NDMA India / SACHET · FEMA / Ready.gov · American Red Cross · OASIS / WMO CAP · MDN Web Docs (Geolocation & Web Storage APIs)</span></div>
+              <div class="speaker-note"><b>Closing:</b> Summarize the three takeaways, thank the audience and invite questions. References are listed at the bottom of the slide.</div>
+            </article>
+
+            <article class="slide live-demo-slide" id="slide-11" data-title="Live Demo">
+              <div class="eyebrow"><span class="eyebrow-icon">✦</span> FINAL PRESENTATION STEP <span class="eyebrow-line"></span> 11 / 11</div>
+              <div class="live-demo-layout">
+                <div class="live-demo-copy">
+                  <div class="hero-kicker">LET'S SEE THE APPLICATION IN ACTION</div>
+                  <h2>LIVE <span class="accent-text">DEMO</span><span class="title-dot">.</span></h2>
+                  <p class="lead">Move from the case study to the working SafeHaven disaster preparedness web app. Explore the dashboard, sample alerts, SOS location flow, emergency contacts, safety guides and preparedness checklist.</p>
+                  <a class="primary-btn live-demo-button" href="../SafeHaven_Disaster_Preparedness/index.html" target="_blank" rel="noopener">OPEN LIVE DEMO <span>↗</span></a>
+                  <p class="live-demo-hint">The demo opens in a new browser tab. Keep this presentation open to return to your slides.</p>
+                </div>
+                <div class="live-demo-card">
+                  <div class="live-demo-icon">✚</div>
+                  <small>SAFEHAVEN · DISASTER PREPAREDNESS</small>
+                  <h3>Be ready.<br><span>Stay safe.</span></h3>
+                  <div class="live-demo-features"><span>01 · DASHBOARD</span><span>02 · SOS & LOCATION</span><span>03 · ALERTS & SAFETY GUIDES</span><span>04 · READINESS CHECKLIST</span></div>
+                </div>
+              </div>
+              <div class="speaker-note"><b>Demo cue:</b> Click Open Live Demo. Show the dashboard first, then demonstrate the SOS location flow, sample alerts, emergency contacts, safety guides and checklist. Explain that sample alerts are illustrative and SOS does not automatically contact rescue services.</div>
+            </article>
+          </div>
+
+          <footer class="controls">
+            <button class="control-btn" id="prevBtn" aria-label="Previous slide">← <span>Previous</span></button>
+            <div class="control-hint">USE <kbd>←</kbd> <kbd>→</kbd> TO NAVIGATE</div>
+            <button class="control-btn next-control" id="nextBtn"><span>Next slide</span> →</button>
+          </footer>
+        </section>
+      </div>
+    </main>
+    <div class="overview-overlay" id="overviewOverlay" hidden>
+      <div class="overview-modal"><div class="overview-head"><div><small>PRESENTATION OVERVIEW</small><h2>Jump to a slide</h2></div><button id="closeOverview" aria-label="Close overview">✕</button></div><div class="overview-grid" id="overviewGrid"></div></div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
